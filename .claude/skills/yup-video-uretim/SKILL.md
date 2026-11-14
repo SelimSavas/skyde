@@ -57,6 +57,7 @@ Kanal kimliği, renkler, oynatma listeleri ve bölüm bölüm ayrıntılı durum
 | "Videoyu üret", animasyon düzeltmesi | `film.js` sahneleri, önizleme kareleri, render | `references/motor-ve-animasyon.md` |
 | YouTube başlık, açıklama, etiketler | Şablonu doldur, sınırları say | `references/youtube-paketi.md` |
 | Kapak, karakter, ortam ya da animasyon görseli | Gemini promptu (İngilizce, STYLE bloğuyla) | `references/gemini-promptlari.md` |
+| Lup'lu kısa video (seslendirme, görsel promptları, film, kayıt, paket) | Tek dosyalık Lup rehberini uygula | `video/lup/LUP-VIDEO-REHBERI.md` |
 | Ses, müzik, efekt, kanca sesi, geçiş sesi | `ses.js` kütüphanesini kullan; kit `node video/araclar/ses-kiti.mjs` | `video/ses/ses-rehberi.md` |
 | "Diğer bölümü at", "tekrar gönder" | Bitmiş videoyu `video/out/` içinde bul ve gönder (gerekirse yeniden üret) | §7 |
 
