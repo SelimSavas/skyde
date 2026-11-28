@@ -10,6 +10,7 @@
  "libraries": [],
  "sections": {},
  "groups": [
+  "Gun01",
   "Maskotlar",
   "Sablonlar",
   "OneCikanlar",
@@ -236,6 +237,112 @@
    "tile": "s",
    "order": [],
    "files": {}
+  },
+  "Gun01": {
+   "name": "Gun01",
+   "tile": "m",
+   "order": [
+    "gun-01-carousel-1.png",
+    "gun-01-carousel-2.png",
+    "gun-01-carousel-3.png",
+    "gun-01-carousel-4.png",
+    "gun-01-carousel-5.png",
+    "gun-01-carousel-6.png",
+    "gun-01-story-1-acilis.png",
+    "gun-01-story-2-anket.png",
+    "gun-01-story-3-soru.png",
+    "gun-01-story-4-gece.png",
+    "gun-01-one-cikan-ada.png",
+    "gun-01-one-cikan-defne.png",
+    "gun-01-one-cikan-topluluk.png",
+    "gun-01-one-cikan-gece.png"
+   ],
+   "files": {
+    "gun-01-carousel-1.png": {
+     "name": "gun-01-carousel-1.png",
+     "blob": "c85ad062fa6ac7c1542d74e72e4a90a8",
+     "size": 1498428,
+     "type": "image/png"
+    },
+    "gun-01-carousel-2.png": {
+     "name": "gun-01-carousel-2.png",
+     "blob": "6d316ecdaa2413b759b99bc2a03655ad",
+     "size": 1398970,
+     "type": "image/png"
+    },
+    "gun-01-carousel-3.png": {
+     "name": "gun-01-carousel-3.png",
+     "blob": "fb217ecee4cb832d96c989e1de3a305f",
+     "size": 1371720,
+     "type": "image/png"
+    },
+    "gun-01-carousel-4.png": {
+     "name": "gun-01-carousel-4.png",
+     "blob": "a0b8d178acf558a8a82da762ec9367e8",
+     "size": 1290073,
+     "type": "image/png"
+    },
+    "gun-01-carousel-5.png": {
+     "name": "gun-01-carousel-5.png",
+     "blob": "36140548c37d3579bf411b4e662cee23",
+     "size": 1375247,
+     "type": "image/png"
+    },
+    "gun-01-carousel-6.png": {
+     "name": "gun-01-carousel-6.png",
+     "blob": "4a906029589aa0d2095e88f1a227fc5c",
+     "size": 1341777,
+     "type": "image/png"
+    },
+    "gun-01-story-1-acilis.png": {
+     "name": "gun-01-story-1-acilis.png",
+     "blob": "948a53061e6ff525669272d6814662a7",
+     "size": 1832767,
+     "type": "image/png"
+    },
+    "gun-01-story-2-anket.png": {
+     "name": "gun-01-story-2-anket.png",
+     "blob": "815658e08a650a3df5b87146a40a14b9",
+     "size": 1710482,
+     "type": "image/png"
+    },
+    "gun-01-story-3-soru.png": {
+     "name": "gun-01-story-3-soru.png",
+     "blob": "43d47481b6f9fcbd53ab29cf91d31ff6",
+     "size": 1547160,
+     "type": "image/png"
+    },
+    "gun-01-story-4-gece.png": {
+     "name": "gun-01-story-4-gece.png",
+     "blob": "735a315b4a050b5db9fe986d9f3e460f",
+     "size": 1365664,
+     "type": "image/png"
+    },
+    "gun-01-one-cikan-ada.png": {
+     "name": "gun-01-one-cikan-ada.png",
+     "blob": "a5e84fad4508f8f6aaf4c0b05f6b991b",
+     "size": 554098,
+     "type": "image/png"
+    },
+    "gun-01-one-cikan-defne.png": {
+     "name": "gun-01-one-cikan-defne.png",
+     "blob": "7f2816712ab80acd7c54184764359cd7",
+     "size": 592753,
+     "type": "image/png"
+    },
+    "gun-01-one-cikan-topluluk.png": {
+     "name": "gun-01-one-cikan-topluluk.png",
+     "blob": "e0dc3f7b7cd8b6ca390b8e1f5425ddc1",
+     "size": 32720,
+     "type": "image/png"
+    },
+    "gun-01-one-cikan-gece.png": {
+     "name": "gun-01-one-cikan-gece.png",
+     "blob": "4f2f07914463e3e941211ffc3e3de099",
+     "size": 213672,
+     "type": "image/png"
+    }
+   }
   }
  },
  "blobs": {},
@@ -245,8 +352,8 @@
  },
  "lastChange": {
   "by": "Claude",
-  "at": "2026-11-03T04:31:48Z",
+  "at": "2026-11-28T08:54:25Z",
   "via": "Claude Code",
-  "note": "İlk sürüm: Anne Defteri stil sistemi, maskotlar, şablonlar, promptlar ve 30 günlük takvim."
+  "note": "Başlangıç 28 Kasım 2026'ya alındı; takvim ve karakter tarihleri güncellendi; Gün 1 paketi eklendi."
  }
 }

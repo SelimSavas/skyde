@@ -1,0 +1,1 @@
+Gün 1 (Cumartesi 28 Kasım 2026, hesabın açılışı) için paylaşıma hazır paket. `gun-01-carousel-1` … `6` sırayla tek carousel olarak paylaşılır; `gun-01-story-1` … `4` aynı akşam 21.05-22.30 arasında. `gun-01-one-cikan-*` 1080 × 1080 öne çıkan kapaklarıdır. Açıklama metni, ilk yorum, biyografi, story çıkartmaları ve saatler `gun-01-paylasim.txt` dosyasındadır.

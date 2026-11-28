@@ -9,8 +9,8 @@ Karakterler her zaman **kâğıt kesik kolaj** stilinde çizilir: mat kâğıt k
 | | |
 |---|---|
 | Yaş | 29 |
-| Dönem | İlk hamileliği. 9 Kasım 2026'da 20+0 haftalık. |
-| Tahmini doğum | 29 Mart 2027 |
+| Dönem | İlk hamileliği. 28 Kasım 2026'da (hesabın açıldığı gün) 20+0 haftalık. |
+| Tahmini doğum | 17 Nisan 2027 |
 | Saç | Koyu kahve, küt kesim (çene hizası), yana taranmış kâkül |
 | Yüz | İki yanağında hafif çiller, sıcak açık buğday ten |
 | Kıyafet | Ada çayı yeşili midi elbise (`adacayi`), açık ada çayı yuvarlak yaka (`adacayi-acik`), karnında bir ton açık kâğıt katmanı |
@@ -24,7 +24,7 @@ Karakterler her zaman **kâğıt kesik kolaj** stilinde çizilir: mat kâğıt k
 | | |
 |---|---|
 | Yaş | 32 |
-| Dönem | Bebeği Pamuk 14 Eylül 2026'da doğdu. 9 Kasım 2026'da 8 haftalık (2 aylık). |
+| Dönem | Bebeği Pamuk 3 Ekim 2026'da doğdu. 28 Kasım 2026'da 8 haftalık (2 aylık). |
 | Saç | Kestane, dağınık topuz, topuzda sarı bir kalem, yüzünün iki yanında birkaç tutam |
 | Yüz | Sıcak buğday ten, yorgun ama gülümseyen |
 | Kıyafet | Kiremit rengi kalın örgü kazak (`kiremit`), koyu kiremit fitilli yaka |
@@ -41,19 +41,20 @@ Krem müslin kundak, kundağın üstünde iki şeftali çizgi, minik ponponlu a�
 
 | Tarih | Ada | Pamuk | İçerik fırsatı |
 |---|---|---|---|
-| 9 Kasım 2026 | 20. hafta | 2 aylık | Hesap açılışı: "Ada ve Defne ile tanışın" |
-| 23 Kasım 2026 | 22. hafta | 10 haftalık | Gebelikte yatış pozisyonu |
-| 14 Aralık 2026 | 25. hafta | 3 aylık | Şeker yükleme testi dönemi (24-28. hafta), Pamuk'un 3. ayı |
-| 21 Aralık 2026 | 26. hafta | | 3. trimestere geri sayım |
-| 4 Ocak 2027 | 28. hafta | | 3. trimester, tekme sayımı, "Ada'nın listesi" |
-| 14 Ocak 2027 | | 4 aylık | |
-| 15 Şubat 2027 | 34. hafta | | Hastane çantası serisi |
-| 1 Mart 2027 | 36. hafta | | Doğum planı, lohusa hazırlığı |
-| 14 Mart 2027 | 37+6 hafta | 6 aylık | Ek gıdaya geçiş serisi |
-| 29 Mart 2027 | 40. hafta | | **Ada'nın doğumu:** hesabın en büyük topluluk anı |
+| 28 Kasım 2026 | 20. hafta | 2 aylık | Hesap açılışı: "Ada ve Defne ile tanışın" |
+| 30 Kasım 2026 | 20. hafta | 8 haftalık | Gebelikte yatış pozisyonu (ilk Uzman Masası) |
+| 26 Aralık 2026 | 24. hafta | 12 haftalık | Şeker yükleme testi dönemi başlıyor (24-28. hafta) |
+| 3 Ocak 2027 | 25. hafta | 3 aylık | Pamuk'un 3. ayı |
+| 9 Ocak 2027 | 26. hafta | | 3. trimestere geri sayım |
+| 23 Ocak 2027 | 28. hafta | | 3. trimester, tekme sayımı, "Ada'nın listesi" |
+| 3 Şubat 2027 | | 4 aylık | |
+| 6 Mart 2027 | 34. hafta | | Hastane çantası serisi |
+| 20 Mart 2027 | 36. hafta | | Doğum planı, lohusa hazırlığı |
+| 3 Nisan 2027 | 38. hafta | 6 aylık | Ek gıdaya geçiş serisi |
+| 17 Nisan 2027 | 40. hafta | | **Ada'nın doğumu:** hesabın en büyük topluluk anı |
 
 Hikâye notları:
-- Ada'nın bebeğinin adını topluluk seçer. Şubat'ta isim anketi yapılır. İlk 3 öneriyi takipçiler verir, sonra oylanır.
+- Ada'nın bebeğinin adını topluluk seçer. Mart başında isim anketi yapılır. İlk 3 öneriyi takipçiler verir, sonra oylanır.
 - Ada'nın doğumu bir "gece notu" ve bir Reels ile duyurulur. Doğum anı gösterilmez; doğumdan sonraki ilk sayfa paylaşılır.
 - Ada doğurduktan sonra hamilelik segmenti için yeni bir karakter katılır (Ada'nın arkadaşı, adı yine toplulukla seçilir). Böylece %50/%50 denge korunur.
 - Defne ve Ada hiçbir zaman "en iyi anne" olmaya çalışmaz. Hata yaparlar, yorulurlar, birbirlerine destek olurlar.
